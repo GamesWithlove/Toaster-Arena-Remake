@@ -30,5 +30,6 @@ public class ToasterGame : ModuleRules
 				"Niagara",
 			}
 		);
+		SetupIrisSupport(Target);
 	}
 }
