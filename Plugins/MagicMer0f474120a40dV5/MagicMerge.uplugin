@@ -1,0 +1,49 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.68",
+	"FriendlyName": "Magic Merge - Mesh and Material Merger",
+	"Description": "Merge Meshes, Materials, and UV maps.",
+	"Category": "Geometry",
+	"CreatedBy": "Jacob Kostenick",
+	"CreatedByURL": "https://www.linkedin.com/in/jacob-kostenick",
+	"DocsURL": "https://www.youtube.com/watch?v=eQrTQ9iVki0&list=PLMu37UUZwLVBUWmu8KCIZ7YyxS6_raFbT",
+	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/115a29c10e354c51b4845c99f6e14960",
+	"SupportURL": "https://discord.gg/TaySMET9C7",
+	"EngineVersion": "5.7.0",
+	"CanContainContent": true,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "MagicMerge",
+			"Type": "Editor",
+			"LoadingPhase": "PreDefault",
+			"PlatformAllowList": [
+				"Win64"
+			],
+			"AdditionalDependencies": [
+				"MeshModelingToolset",
+				"MeshModelingToolsetExp",
+				"SkeletalMeshModelingTools",
+				"AnimGraph",
+				"Interchange",
+				"MagicMergeRuntime"
+			]
+		},
+		{
+			"Name": "MagicMergeRuntime",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "GeometryProcessing",
+			"Enabled": true
+		},
+		{
+			"Name": "SkeletalMerging",
+			"Enabled": true
+		}
+	]
+}
