@@ -72,3 +72,6 @@ Binaries/Linux/Toaster_rebootServer.sym
 Binaries/Win64/Toaster_reboot-Win64-Shipping.exe
 Binaries/Win64/Toaster_reboot-Win64-DebugGame.exe
 Content/modloading.log
+*.ucas
+*.log
+/LocalDerivedDataCache
